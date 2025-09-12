@@ -95,12 +95,7 @@ public class AuthService : IAuthService
             Email = request.Email,
             EmailConfirmed = true,
             FullName = request.FullName,
-            PhoneNumber = request.PhoneNumber,
             Role = "User", // Default role
-            OrgId = request.OrgId,
-            UnitId = request.UnitId,
-            PositionId = null, // Set to null to avoid foreign key constraint issues
-            PositionName = request.PositionName,
             CreatedAt = DateTime.UtcNow
         };
 
